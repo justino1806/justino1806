@@ -85,7 +85,7 @@ const Justino = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,postman,next,mysql,postgres,supabase,mongodb,firebase,git,github,figma,vscode,androidstudio&perline=9"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,kotlin,postman,next,mysql,postgres,supabase,mongodb,firebase,git,github,figma,vscode,androidstudio&perline=9"/>
 
 </div>
 
@@ -98,6 +98,7 @@ const Justino = {
 | 🔐 Stegalock | File Encryption |
 | 🗓️ Meetra | Smart Event Scheduling |
 | 📦 StockFlow API | Inventory Management Backend API |
+| 📱 ScanLocal | Local Network and Device Scanner |
 
 ---
 
